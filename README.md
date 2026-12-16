@@ -15,7 +15,7 @@ This repository documents my walkthrough, the attack techniques I used, and proo
 
 **Achievement unlocked: ROOTED** (Operator: `precious`, Lab 3: Asymmetric Encryption)
 
-!(certificate_precious_Lab_3__Asymmetric_Encryption.png)
+(certificate_precious_Lab_3__Asymmetric_Encryption.png)
 
 ---
 
